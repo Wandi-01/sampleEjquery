@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praktikum jQuery Logic</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+
+    <style>
+      body {
+        font-family: Arial;
+        background-color: #f2f2f2;
+        margin: 0;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: auto;
+      }
+
+      .bagian {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+      }
+
+      h1,
+      h2 {
+        text-align: center;
+      }
+
+      input {
+        padding: 10px;
+        width: 90%;
+        margin: 8px 0;
+      }
+
+      button {
+        padding: 10px 15px;
+        background: #2563eb;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        margin: 5px 0;
+      }
+
+      button:hover {
+        background: #1d4ed8;
+      }
+
+      .kotak {
+        background: #e5e7eb;
+        padding: 15px;
+        margin: 8px 0;
+        border-radius: 5px;
+      }
+
+      .barang {
+        background: #e5e7eb;
+        padding: 12px;
+        margin: 8px 0;
+        border-radius: 5px;
+      }
+
+      #hasilNilai {
+        font-weight: bold;
+      }
+
+      .status-stok {
+        display: inline;
+        margin-left: 5px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Praktikum jQuery Logic</h1>
+      <p style="text-align: center">Belajar IF ELSE dan EACH menggunakan jQuery</p>
+
+      <!-- BAGIAN 1 -->
+      <div class="bagian">
+        <h2>1. Cek Kelulusan Mahasiswa</h2>
+
+        <input type="number" id="nilai" placeholder="Masukkan nilai 0-100" />
+
+        <br />
+
+        <button id="cekNilai">Cek Nilai</button>
+
+        <p id="hasilNilai"></p>
+      </div>
+
+      <!-- BAGIAN 2 -->
+      <div class="bagian">
+        <h2>2. Perulangan EACH</h2>
+
+        <div class="kotak">Pemrograman Web</div>
+        <div class="kotak">Basis Data</div>
+        <div class="kotak">Sistem Informasi</div>
+        <div class="kotak">Analisis Sistem</div>
+
+        <button id="ubahWarna">Ubah Semua Warna</button>
+      </div>
+
+      <!-- BAGIAN 3 -->
+      <div class="bagian">
+        <h2>3. Cek Stok Barang</h2>
+
+        <div class="barang" data-stok="10">Laptop (Stok: 10)</div>
+        <div class="barang" data-stok="0">Mouse (Stok: 0)</div>
+        <div class="barang" data-stok="3">Keyboard (Stok: 3)</div>
+        <div class="barang" data-stok="7">Monitor (Stok: 7)</div>
+
+        <button id="cekStok">Cek Status Stok</button>
+
+        <p id="hasilStok"></p>
+      </div>
+    </div>
+  </body>
+</html>
